@@ -4,6 +4,12 @@ A complete data analysis project in Python: generate (or load) a retail sales da
 
 ![Monthly revenue](output/monthly_revenue.png)
 
+## Screenshots
+
+![Console report](screenshots/report.png)
+
+_Captured from a real run._
+
 ## What it does
 
 1. `data/generate_dataset.py` creates a reproducible 2,000-order sales dataset (`data/sales.csv`) with regions, categories, products, units and prices. Seeded, so you get the same data every run.
