@@ -1,0 +1,19 @@
+Orders:          2000
+Total revenue:   1,904,815.09
+Average order:   952.41
+Units sold:      8985
+
+Revenue by category:
+  Electronics     1,121,048.38
+  Furniture         489,957.93
+  Sports            147,727.73
+  Clothing          123,986.88
+  Grocery            22,094.17
+
+Revenue by region:
+  East              538,801.32
+  North             482,925.50
+  South             451,358.67
+  West              431,729.60
+
+Best product by revenue: Smartphone
